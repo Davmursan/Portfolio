@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    <title>Portfolio</title>
+</head>
+
+<body>
+    <header>
+        <img id="logo" src="Imagenes/image.png" alt="">
+
+        <nav>
+            <ul>
+                <li><a href="sobreMi.html">Sobre mi</a></li>
+                <li><a href="#">Proyectos</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+            <p>|</p>
+            <a href="#" class="btn-cv">
+                <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7 10 12 15 17 10" />
+                    <line x1="12" y1="15" x2="12" y2="3" />
+                </svg>
+                <span>Descargar CV</span>
+            </a>
+        </nav>
+
+
+    </header>
+
+    <main>
+
+        <article id="textoPrincipal">
+            <h1>HOLA, SOY <span id="spanHero">DAVID</span></h1>
+        </article>
+
+        <article id="textoSecundario">
+            <p>Soy estudiante de primero de DAW, soy una persona curiosa al que le gustan las nuevas tecnologías.</p>
+        </article>
+
+        <article id="botonesMain">
+            <button class="btnMain" id="verCurriculum" onclick="verCurriculum()">VER CURRICULUM</button>
+            <button class="btnMain" onclick="mostrarRedes()">DÓNDE ENCONTRARME</button>
+        </article>
+        <!-- Sección oculta, se muestra con verCurriculum() -->
+        <article id="curriculum">
+            <img src="Imagenes/curriculumCanva.png" alt="">
+            <button id="ocultarCurriculum" onclick="ocultarCurriculum()">Cerrar Curriculum</button>
+        </article>
+
+        <!-- Esta sección section está escondida por defecto, se visualiza con la función onclick mostrarRedes() -->
+        <section id="redesSociales">
+            <div class="card-container">
+                <article class="card" id="linkedin">
+                    <a href="www.linkedin.com/in/david-murcia-sanchez">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44">
+                            <rect width="48" height="48" rx="8" fill="#0A66C2" />
+                            <path fill="#FFFFFF"
+                                d="M14.25 19.5H9.5V35h4.75V19.5zM11.88 12a2.76 2.76 0 1 0 0 5.52 2.76 2.76 0 0 0 0-5.52zM37.5 35h-4.74v-8.1c0-2.04-.74-3.44-2.57-3.44-1.4 0-2.23.94-2.59 1.86-.14.33-.17.79-.17 1.25V35h-4.74s.06-14 0-15.5h4.74v2.26c.63-.97 1.76-2.38 4.29-2.38 3.13 0 5.78 2.05 5.78 6.5V35z" />
+                        </svg>
+                    </a>
+                    <h3>LinkedIn</h3>
+                    <p>David Murcia</p>
+                    <p>Conectemos para hablar de oportunidades laborales, networking y proyectos tech.</p>
+                    <div class="card-footer">
+                        <hr>
+                        <a href="www.linkedin.com/in/david-murcia-sanchez" target="_blank"  class="btnCard">Ver perfil</a>
+                    </div>
+                </article>
+                <article class="card" id="github">
+                    <a href="https://github.com/Davmursan">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44">
+                            <rect width="48" height="48" rx="8" fill="#24292F" />
+                            <path fill="#FFFFFF" fill-rule="evenodd" clip-rule="evenodd"
+                                d="M24 8C15.16 8 8 15.16 8 24c0 7.08 4.58 13.07 10.94 15.19.8.15 1.1-.34 1.1-.77 0-.38-.01-1.39-.02-2.73-4.45.97-5.39-2.15-5.39-2.15-.73-1.85-1.78-2.34-1.78-2.34-1.45-1 .11-.97.11-.97 1.61.11 2.45 1.65 2.45 1.65 1.42 2.44 3.74 1.74 4.66 1.33.15-1.04.56-1.74 1.01-2.14-3.55-.4-7.29-1.78-7.29-7.91 0-1.75.63-3.17 1.65-4.29-.16-.4-.72-2.03.16-4.24 0 0 1.34-.43 4.4 1.64 1.28-.36 2.65-.54 4.01-.54 1.36 0 2.73.18 4.01.54 3.05-2.07 4.39-1.64 4.39-1.64.88 2.21.32 3.84.16 4.24 1.03 1.12 1.65 2.54 1.65 4.29 0 6.15-3.74 7.5-7.31 7.89.57.5 1.09 1.48 1.09 2.98 0 2.15-.02 3.88-.02 4.41 0 .44.29.94 1.11.78C35.43 37.06 40 31.07 40 24c0-8.84-7.16-16-16-16z" />
+                        </svg>
+                    </a>
+                    <h3>GitHub</h3>
+                    <p>Repositorios & Código</p>
+                    <p>Explora mis proyectos independientes y prácticas académicas.</p>
+                    <div class="card-footer">
+                        <hr>
+                        <a href="https://github.com/Davmursan" target="_blank" class="btnCard">Cuenta Personal</a>
+                        <a href="https://github.com/Deivils" target="_blank" class="btnCard">Cuenta Estuiantil</a>
+                
+                        </a>
+                    </div>
+                
+                </article>
+                <article class="card" id="Email">
+                    <div class="card-logo">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44">
+                            <path fill="#4285F4" d="M7 41h6V23L3 15.5V37c0 2.2 1.8 4 4 4z" />
+                            <path fill="#34A853" d="M41 41H35V23L45 15.5V37c0 2.2-1.8 4-4 4z" />
+                            <path fill="#EA4335" d="M35 11.5L24 20 13 11.5V23l11 8.5 11-8.5v-11.5z" />
+                            <path fill="#FBBC05" d="M45 15.5L35 23V11.5l6.4-4.8c2.3-1.7 3.6.8 3.6 3.3v5.5z" />
+                            <path fill="#C5221F" d="M3 15.5L13 23V11.5L6.6 6.7C4.3 5 3 7.5 3 10v5.5z" />
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44">
+                            <path fill="#0078D4" d="M28 8h12a2 2 0 0 1 2 2v28a2 2 0 0 1-2 2H28V8z" />
+                            <path fill="#28A8EA" d="M42 16.5L28 26V8h12a2 2 0 0 1 2 2v6.5z" />
+                            <path fill="#005A9E" d="M28 26l14 9.5V38a2 2 0 0 1-2 2H28V26z" />
+                            <rect x="6" y="11" width="22" height="26" rx="3" fill="#0078D4" />
+                            <circle cx="17" cy="24" r="6.5" fill="#FFFFFF" />
+                            <circle cx="17" cy="24" r="3.5" fill="#0078D4" />
+                        </svg>
+                    </div>
+                    <h3>Gmail | Outlook</h3>
+                    <p>Cuentas de correo de Google & Microsoft</p>
+                    <p>Escribeme directamente, le contactare lo antes posible.</p>
+                    <div class="card-footer">
+                        <hr>
+                        <a href="mailto:davidmurciasanchez@gmail.com" target="_blank" class="btnCard">Gmail</a>
+                        <a href="mailto:damusa5@hotmail.com" target="_blank" class="btnCard">Outlook</a>
+                
+                        </a>
+                    </div>
+                </article>
+                <article class="card" id="whatsapp">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="44" height="44">
+                        <rect width="48" height="48" rx="10" fill="#25D366" />
+                        <path fill="#FFFFFF" fill-rule="evenodd" clip-rule="evenodd"
+                            d="M24 8C15.2 8 8 15.2 8 24c0 2.8.7 5.5 2.1 7.9L8 39l7.3-1.9c2.3 1.3 4.9 1.9 7.7 1.9 8.8 0 16-7.2 16-16S32.8 8 24 8zm0 29.3c-2.4 0-4.8-.6-6.8-1.8l-.5-.3-4.5 1.2 1.2-4.4-.3-.5c-1.3-2.1-2-4.6-2-7.1 0-7.3 6-13.3 13.3-13.3 7.3 0 13.3 6 13.3 13.3 0 7.3-5.9 13.3-13.3 13.3z" />
+                        <path fill="#FFFFFF"
+                            d="M36.2 28.5c-.5-.2-2.9-1.4-3.3-1.6-.4-.2-.8-.2-1.1.2-.3.5-1.3 1.6-1.6 1.9-.3.3-.6.4-1.1.2-.5-.2-2.2-.8-4.2-2.6-1.6-1.4-2.6-3.1-2.9-3.7-.3-.5 0-.8.2-1 .2-.2.5-.5.7-.8.2-.3.3-.5.5-.8.1-.3.1-.6 0-.8-.1-.2-.9-2.3-1.3-3.1-.4-.8-.7-.7-1.1-.7h-.9c-.3 0-.9.1-1.3.6-.5.5-1.8 1.7-1.8 4.2s1.8 4.9 2.1 5.3c.3.4 3.6 5.5 8.7 7.7 1.2.5 2.2.8 2.9 1.1 1.2.4 2.4.3 3.3.2 1-.1 2.9-1.2 3.3-2.3.4-1.2.4-2.2.3-2.4-.2-.3-.6-.5-1.1-.7z" />
+                    </svg>
+                    <h3>WhatsApp</h3>
+                    <p>Chat Rápido</p>
+                    <p>Respuesta habitual en menos de 2 horas para consultas ágiles y feedback.</p>
+                    <div class="card-footer">
+                        <hr>
+                        <a href="#" target="_blank"  class="btnCard btnWhatsapp">Iniciar Chat</a>
+                    </div>
+                </article>
+            </div>
+
+            <button id="ocultarCurriculum" onclick="ocultarRedes()">Cerrar Redes Sociales</button>
+        </section>
+
+    </main>
+
+    <footer id="footerSobreMi">
+        <hr>
+        <p>Desarrollado desde cero con HTML y CSS | David 2026/2027</p>
+    </footer>
+
+
+    <script src="app.js"></script>
+</body>
+
+</html>

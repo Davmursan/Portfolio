@@ -1,0 +1,305 @@
+
+/* Reseteo la página de margin y padding, le añado box-sizing por si acaso*/
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilizo el la base de toda la página*/
+
+body{
+    margin: 0;
+    min-height: 100vh;
+    background-color: #0b0f19;
+    background-image: radial-gradient(circle at 50% 0%, #1a233a 0%, #0b0f19 75%);
+    color: #f1f5f9;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+/*****************************************************************************************************************/
+/* HEADER */
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 30px;
+    width: 90%;
+    margin: 0 auto;
+}
+
+#logo{
+    width: 150px;
+    height: 60px;
+    margin-left: 30px;
+}
+
+nav{
+
+    /* Hago flex al contenedor padre nav */
+    display: flex;
+    align-items: center;
+
+    ul{
+        display: flex; /* Vuelvo a usar el display flex, asi puedo colocar los li en línea*/
+        list-style: none;
+        gap: 40px;
+        
+
+        a{
+            display: inline-block;
+            color: #fff;
+            text-decoration: none;
+            font-size: 20px;
+            padding: 10px 20px;
+            border-radius: 20px;
+            border: 1px solid transparent; /* Le añado este borde transparente para que cuando :hover actue no haga movimiento */
+            transition: transform 0.5s ease, box-shadow 0.2s ease;
+            
+
+        }
+        a:hover{
+            border: 1px solid #fff;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6); /* Al hacerle esto hace el efecto de que son botones*/ 
+            transform: translateY(-2px);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4); /* Esto lo he copiado del boton que me creo la IA */ 
+        }
+    }
+
+    p{
+        margin: 0 50px;
+        font-size: 30px;
+        color: #fff;
+        font-weight: 100;
+
+    }
+}
+
+/************************************************************************************************************************************************************************/
+/* ****************************  MAIN **********************************/
+
+main{
+    display: flex;
+    width: 90%;
+    flex-direction: column;
+    align-content: center;
+    text-align: center;
+    margin: 150px auto;
+    margin-bottom: 200px;
+
+    #textoPrincipal{
+        font-size: 2.5em;
+        margin-bottom: 20px;
+        
+
+    }
+
+    #spanHero{
+        background: linear-gradient(135deg, #6366f1, #8b5cf6);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        color: transparent;
+        display: inline-block;
+    }
+
+    #textoSecundario{
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    #botonesMain{
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+
+        .btnMain{
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            transition: transform 0.5s ease, box-shadow 0.2s ease;
+            font-size: 20px;
+            border: 1px solid transparent;
+        }
+
+        .btnMain:hover{
+            border: 1px solid #fff;
+            transform: translateY(-4px);
+            box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+        }
+    }
+}
+
+.btn-cv{
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem; /* Separación entre el icono y el texto */
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #ffffff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 20px;
+    transition: transform 0.5s ease, box-shadow 0.2s ease;
+    border: 1px solid transparent;
+
+}
+
+.btn-cv:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+    border: 1px solid #fff;
+}
+
+
+
+footer{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 200;
+    
+    
+    hr{
+        color: #fff;
+        box-shadow: 2px 2px 5px;
+        width: 90%;
+        margin: 150px auto;
+    }
+
+    p{
+        margin-bottom: 100px;
+    }
+}
+
+#curriculum img{
+    border-radius: 10px;
+    border: 1px solid #6366f1;
+    height: 100vh;
+    margin: 50px auto;
+    display: block;
+}
+
+#curriculum img:hover{
+    transform: scale(2em);
+}
+
+
+
+#ocultarCurriculum{
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: transform 0.5s ease, box-shadow 0.2s ease;
+    font-size: 20px;
+    
+}
+
+#ocultarCurriculum:hover{
+    text-align: center;
+    border: 1px solid #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+#curriculum{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    display: none;
+}
+
+
+/* Estilizo la parte de las redes sociales*/
+
+#redesSociales{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 90%;
+    margin: 100px auto;
+    gap: 40px;
+    display: none;
+}
+
+.card-container{
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+.card {
+    width: 22%;
+    border: 1px solid #fff;
+    padding: 15px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    border-radius: 12px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    text-align: left;
+    transition: transform 1s ease, box-shadow 0.25s ease;
+    filter: drop-shadow(-4px -4px 10px #6366f1)
+                drop-shadow(4px 4px 10px #8b5cf6);
+
+    hr {
+        color: #fff;
+        box-shadow: 2px 2px 5px;
+        margin: 0 auto;
+        width: 100%;
+    }
+}
+
+.card:hover{
+    transform: translateY(-50px);
+    filter: drop-shadow(-8px -8px 15px #6366f1)
+                drop-shadow(8px 8px 15px #8b5cf6);
+}
+
+.btnCard{
+    width: 100%;
+    background: #7957c8;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 20px;
+    transition: transform 0.5s ease, box-shadow 0.2s ease;
+    font-size: 14px;
+    border: 1px solid transparent;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.btnCard:hover{
+    border: 1px solid #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+
+/* Contenedor que agrupa el hr y el botón */
+.card-footer {
+    margin-top: auto;        /* Empuja este contenedor al final absoluto de la tarjeta */
+    width: 100%;             /* Ocupa todo el ancho disponible */
+    display: flex;
+    flex-direction: column;
+    gap: 12px;               /* Espacio uniforme entre el hr y el botón */
+}
+
+/* Ajuste del separador para que cruce toda la tarjeta */
+.card-footer hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2); /* Línea sutil integrada con el fondo */
+    margin: 0;
+}
+
+.btnWhatsapp{
+    background-color: green;
+}

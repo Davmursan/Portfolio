@@ -43,7 +43,7 @@ nav{
     ul{
         display: flex; /* Vuelvo a usar el display flex, asi puedo colocar los li en línea*/
         list-style: none;
-        gap: 40px;
+        gap: 30px;
         
 
         a{
@@ -163,9 +163,20 @@ footer{
     
     hr{
         color: #fff;
-        box-shadow: 2px 2px 5px;
+        height: 10px;
+        background-color: #fff;
         width: 90%;
         margin: 150px auto;
+        transition: transform 2s ease, box-shadow 0.25s ease;
+        filter: drop-shadow(-2px -2px 5px #6366f1)
+                drop-shadow(2px 2px 5px #8b5cf6);
+
+    }
+
+    hr:hover{
+        transform: translateY(-50px);
+    filter: drop-shadow(-5px -5px 9px #6366f1)
+                drop-shadow(5px 5px 9px #8b5cf6);
     }
 
     p{
@@ -302,4 +313,21 @@ footer{
 
 .btnWhatsapp{
     background-color: green;
+}
+
+
+@media(max-width: 1109px){
+
+    p{
+        display: none;
+    }
+    .btn-cv{
+        display: none;
+    }
+}
+
+@media(max-width: 747px){
+    nav ul{
+        flex-direction: column;
+    }
 }
